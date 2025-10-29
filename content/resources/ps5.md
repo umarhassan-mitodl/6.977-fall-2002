@@ -7,8 +7,6 @@ description: Problem set on recombination in semiconductors, the spontaneous emi
 file: /courses/6-977-semiconductor-optoelectronics-theory-and-design-fall-2002/4200a67d47fbfa2e95c090f56c3feb6d_ps5.pdf
 file_size: 118473
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

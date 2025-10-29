@@ -8,8 +8,6 @@ description: "Problem set on semiconductor lasers, the relationship between the 
 file: /courses/6-977-semiconductor-optoelectronics-theory-and-design-fall-2002/f212c9cee3a034d168842fee1ade4517_ps6.pdf
 file_size: 157816
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

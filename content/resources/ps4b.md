@@ -6,8 +6,6 @@ description: "Problem set on the electrical properties of a quantum well semicon
 file: /courses/6-977-semiconductor-optoelectronics-theory-and-design-fall-2002/a38b0127274a51d4673317e471b32d21_ps4b.pdf
 file_size: 126913
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

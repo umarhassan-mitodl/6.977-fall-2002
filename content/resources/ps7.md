@@ -7,8 +7,6 @@ description: Problem set on material properties, the relationship between materi
 file: /courses/6-977-semiconductor-optoelectronics-theory-and-design-fall-2002/50ac11af5e06472fc5a8e0ee457882d6_ps7.pdf
 file_size: 119191
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

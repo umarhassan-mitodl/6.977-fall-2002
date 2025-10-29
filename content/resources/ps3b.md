@@ -6,8 +6,6 @@ description: "Problem set on the design of a quantum well electroabsorption modu
 file: /courses/6-977-semiconductor-optoelectronics-theory-and-design-fall-2002/010c9029906ad460509bf2bd05ceaf17_ps3b.pdf
 file_size: 146887
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -5,8 +5,6 @@ description: Problem set on photodetection, electrostatics of heterojunction dio
 file: /courses/6-977-semiconductor-optoelectronics-theory-and-design-fall-2002/92795b7000aadbdec5d2b9c6efb62a75_ps2.pdf
 file_size: 110136
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -7,8 +7,6 @@ description: "Problem set on semiconductor electronics, approximations to the Fe
 file: /courses/6-977-semiconductor-optoelectronics-theory-and-design-fall-2002/f5c736cdd27ea744b80ee310ae9640c6_ps1b.pdf
 file_size: 212383
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -6,8 +6,6 @@ description: Problem set on complex optical resonators, surface emitting laser c
 file: /courses/6-977-semiconductor-optoelectronics-theory-and-design-fall-2002/73878059b0816121fb05c9c9f00c3fac_ps8b.pdf
 file_size: 123565
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
